@@ -13,7 +13,7 @@ def generate_llm_response(transcribed_text: str, all_task: dict) -> dict:
 
     prompt = fetch_default_prompt(transcribed_text,all_task)
 
-    # Stream the response from Gemini
+    # Stream the response from Gemini - shashi comment
     response_text = ""
     try:
         response = model.generate_content(prompt, stream=True)
